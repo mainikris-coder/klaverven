@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Klaver Ven – Lær at spille klaver med billeder og leg</title>
+  <meta name="description" content="Klaver Ven er en 100 % offline, børnevenlig iPad-app, der lærer børn på 4–10 år at spille klaver med håndtegnede farveblyant-ikoner – uden at kunne læse noder.">
+  <meta name="theme-color" content="#141B2D">
+  <link rel="icon" type="image/png" href="assets/app-icon.png">
+  <link rel="apple-touch-icon" href="assets/app-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Klaver Ven">
+  <meta property="og:title" content="Klaver Ven – Lær at spille klaver med billeder og leg">
+  <meta property="og:description" content="Børnevenlig, 100 % offline klaverapp til iPad. Følg de faldende farveblyant-ikoner og spil med på dit eget klaver.">
+  <meta property="og:image" content="https://mainikris-coder.github.io/klaverven/assets/screenshot-gameplay.png">
+  <meta property="og:locale" content="da_DK">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://mainikris-coder.github.io/klaverven/assets/screenshot-gameplay.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="#top">
+        <img src="assets/app-icon.png" width="36" height="36" alt="Klaver Ven app-ikon" data-en-alt="Klaver Ven app icon">
+        <span>Klaver Ven</span>
+      </a>
+      <nav class="nav" aria-label="Navigation" data-en-aria="Main navigation">
+        <a href="#funktioner" data-en="Features">Funktioner</a>
+        <a href="#skaermbilleder" data-en="Screenshots">Skærmbilleder</a>
+        <a href="#privatliv" data-en="Privacy">Privatliv</a>
+        <a href="#support" data-en="Support">Support</a>
+      </nav>
+      <div class="lang" role="group" aria-label="Sprog / Language">
+        <button type="button" data-lang="da" aria-pressed="true">DA</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" style="padding-bottom:0">
+      <div class="wrap">
+        <h1 data-en="Learn Piano — Through Pictures and Play">Lær at spille klaver — med billeder og leg</h1>
+        <p class="lead" data-en="Klaver Ven helps children aged 4–10 learn to play a real piano — without reading sheet music first. Place the iPad on the music stand and follow the hand-drawn crayon icons.">Klaver Ven hjælper børn på 4–10 år med at lære at spille på et rigtigt klaver – uden at skulle kunne læse noder først. Stil iPad'en på nodeholderen og følg de håndtegnede farveblyant-ikoner.</p>
+        <div class="cta">
+          <a class="btn primary" href="#support" data-en="Coming soon to the App Store">Kommer snart i App Store</a>
+          <a class="btn secondary" href="#sadan-virker-det" data-en="See how it works">Se hvordan det virker</a>
+        </div>
+        <div class="hero-shot">
+          <div class="frame">
+            <img src="assets/screenshot-gameplay.png" width="2000" height="1305" alt="Spilleskærm i Klaver Ven med faldende farvede noder med farveblyant-ikoner og et 28-tangenters billedklaver" data-en-alt="Klaver Ven gameplay screen with falling colored notes with crayon icons and a 28-key picture piano">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="sadan-virker-det">
+      <div class="wrap">
+        <h2 data-en="How it works">Sådan virker det</h2>
+        <p class="sub" data-en="Three simple steps from the couch to the piano.">Tre enkle trin fra sofaen til klaveret.</p>
+        <div class="steps">
+          <div class="card step">
+            <div class="num">1</div>
+            <h3 data-en="Place the iPad on the piano">Stil iPad'en på klaveret</h3>
+            <p data-en="Or play directly on the on-screen keyboard. The app listens via the microphone or USB/Bluetooth MIDI.">Eller spil direkte på skærmen. Appen lytter via mikrofonen eller USB/Bluetooth MIDI.</p>
+          </div>
+          <div class="card step">
+            <div class="num">2</div>
+            <h3 data-en="Pick a song from Level 1–4">Vælg en sang fra Niveau 1–4</h3>
+            <p data-en="20 familiar songs, from Twinkle Little Star to Minuet in G.">20 velkendte sange, fra Lille Stjerne til Menuet i G.</p>
+          </div>
+          <div class="card step">
+            <div class="num">3</div>
+            <h3 data-en="Follow the hand-drawn crayon icons">Følg de håndtegnede farveblyant-ikoner</h3>
+            <p data-en="Wait Mode follows your tempo — the song patiently waits for the right key.">Ventetilstanden følger dit tempo – sangen venter tålmodigt på den rigtige tangent.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skaermbilleder" class="gallery">
+      <div class="wrap">
+        <h2 data-en="Screenshots">Skærmbilleder</h2>
+        <p class="sub" data-en="Tap a picture to zoom in.">Tryk på et billede for at zoome.</p>
+        <div class="tabs" role="tablist">
+          <button type="button" role="tab" id="tab-gameplay" aria-controls="panel-gameplay" aria-selected="true" data-en="Gameplay">Spil</button>
+          <button type="button" role="tab" id="tab-library" aria-controls="panel-library" aria-selected="false" data-en="Song library">Sangbibliotek</button>
+          <button type="button" role="tab" id="tab-settings" aria-controls="panel-settings" aria-selected="false" data-en="Settings">Indstillinger</button>
+        </div>
+
+        <figure class="panel" id="panel-gameplay" role="tabpanel" aria-labelledby="tab-gameplay" style="margin-top:0;margin-bottom:0">
+          <div class="frame"><button type="button" class="zoomable"><img src="assets/screenshot-gameplay.png" width="2000" height="1305" loading="lazy" alt="Spilleskærm med Lille Peter Edderkop, faldende farvede noder, sangtekst og billedklaver" data-en-alt="Gameplay screen with Little Peter Spider, falling colored notes, lyrics and picture piano"></button></div>
+          <figcaption data-en="Follow the falling colored-pencil icons and play along on your own piano.">Følg de faldende farveblyant-ikoner og spil med på dit eget klaver.</figcaption>
+        </figure>
+        <figure class="panel" id="panel-library" role="tabpanel" aria-labelledby="tab-library" hidden style="margin:0">
+          <div class="frame"><button type="button" class="zoomable"><img src="assets/screenshot-library.png" width="2000" height="1305" loading="lazy" alt="Sangbibliotek med 20 sange fordelt på Niveau 1–4 og optjente stjerner" data-en-alt="Song library with 20 songs across Levels 1–4 and earned stars"></button></div>
+          <figcaption data-en="20 classic songs organized across 4 beginner-friendly tiers.">20 velkendte børne- og klassiske sange opdelt i 4 overskuelige niveauer.</figcaption>
+        </figure>
+        <figure class="panel" id="panel-settings" role="tabpanel" aria-labelledby="tab-settings" hidden style="margin:0">
+          <div class="frame"><button type="button" class="zoomable"><img src="assets/screenshot-settings.png" width="2000" height="1305" loading="lazy" alt="Indstillinger med baggrundsfarve, mikrofonfølsomhed, rumstøj-kalibrering og tonesymboler" data-en-alt="Settings with background color, microphone sensitivity, room calibration and note symbols"></button></div>
+          <figcaption data-en="Customize tempo, background color, room calibration, and note symbols in one tap.">Tilpas tempo, baggrundsfarve, rumkalibrering og tonesymboler med ét tryk.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="funktioner">
+      <div class="wrap">
+        <h2 data-en="Key features">Nøglefunktioner</h2>
+        <p class="sub" data-en="Made for small hands, patient learning and real pianos.">Lavet til små hænder, tålmodig læring og rigtige klaverer.</p>
+        <div class="features">
+          <div class="card feature"><div class="icon" aria-hidden="true">⏳</div><h3 data-en="Wait Mode">Ventetilstand</h3><p data-en="The song waits until the right key is played — never a stressful “Game Over”.">Sangen venter, til barnet rammer den rigtige tangent – aldrig et stressende "Game Over".</p></div>
+          <div class="card feature"><div class="icon" aria-hidden="true">🎤</div><h3 data-en="Acoustic microphone &amp; MIDI">Akustisk mikrofon &amp; MIDI</h3><p data-en="Listens to your piano in real time, via USB/Bluetooth MIDI, or play on-screen. 1.5 s room calibration and Listen first.">Lytter til dit klaver i realtid, via USB/Bluetooth MIDI – eller spil på skærmen. 1,5 sek. rumkalibrering og Lyt først.</p></div>
+          <div class="card feature"><div class="icon" aria-hidden="true">🎵</div><h3 data-en="20 songs in 4 levels">20 sange i 4 niveauer</h3><p data-en="From Twinkle Little Star, Frère Jacques and Itsy Bitsy Spider to Minuet in G and a lullaby.">Fra Lille Stjerne, Mester Jakob og Lille Peter Edderkop til Menuet i G og Godnatsang.</p></div>
+          <div class="card feature"><div class="icon" aria-hidden="true">🙌</div><h3 data-en="1- and 2-hand play">1- og 2-hånds spil</h3><p data-en="Start with the right hand and build up calmly to both hands.">Start med højre hånd og byg roligt op til begge hænder.</p></div>
+          <div class="card feature"><div class="icon" aria-hidden="true">🖍️</div><h3 data-en="Hand-drawn crayon icons">Håndtegnede farveblyant-ikoner</h3><p data-en="Switch freely between Crayon, Emojis or Letters only (c', f#', b').">Skift frit mellem Farveblyant, Emojis eller Kun bogstaver (c', fis', h').</p></div>
+          <div class="card feature"><div class="icon" aria-hidden="true">🇩🇰</div><h3 data-en="Danish &amp; English">Dansk &amp; Engelsk</h3><p data-en="Switch language instantly inside the app.">Øjeblikkeligt sprogskift i appen.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="privatliv" class="privacy">
+      <div class="wrap">
+        <h2 data-en="Peace of mind for parents">Tryghed &amp; privatliv for forældre</h2>
+        <p class="sub" data-en="All audio processing happens locally in the device's memory (RAM). No audio is recorded.">Al lydbehandling sker lokalt i enhedens hukommelse (RAM). Ingen lyd optages.</p>
+        <div class="badges">
+          <div class="badge"><strong>100 %</strong><span data-en="offline">offline</span></div>
+          <div class="badge"><strong>0</strong><span data-en="ads">reklamer</span></div>
+          <div class="badge"><strong>0</strong><span data-en="tracking">sporing</span></div>
+          <div class="badge"><strong>0</strong><span data-en="user accounts">brugerkonti</span></div>
+        </div>
+        <p class="center"><a class="btn primary" href="privacy.html" data-en="Read the privacy policy">Læs privatlivspolitikken</a></p>
+      </div>
+    </section>
+
+    <section id="support">
+      <div class="wrap">
+        <h2 data-en="Support">Support</h2>
+        <p class="sub" data-en="Quick answers to common questions.">Hurtige svar på almindelige spørgsmål.</p>
+        <div class="faq">
+          <details><summary data-en="Do I need to read sheet music?">Skal jeg kunne læse noder?</summary><p data-en="No. Every key has its own hand-drawn icon, so your child can see which key to press next.">Nej. Hver tangent har sit eget håndtegnede ikon, så barnet kan se, hvilken tangent der skal trykkes på næste gang.</p></details>
+          <details><summary data-en="Do I need a real piano?">Skal jeg have et rigtigt klaver?</summary><p data-en="It works best with an acoustic or digital piano, but you can also play directly on the on-screen keyboard.">Det virker bedst med et akustisk eller digitalt klaver, men du kan også spille direkte på skærmtangentbordet.</p></details>
+          <details><summary data-en="The app does not hear my piano — what now?">Appen hører ikke mit klaver – hvad nu?</summary><p data-en="Run the 1.5 second room calibration in Settings, place the iPad close to the piano, and make sure microphone access is allowed. You can also connect via USB/Bluetooth MIDI.">Kør rumstøj-kalibreringen (1,5 sek.) under Indstillinger, stil iPad'en tæt på klaveret, og tjek at mikrofonadgang er tilladt. Du kan også forbinde via USB/Bluetooth MIDI.</p></details>
+          <details><summary data-en="Does the app work without internet?">Virker appen uden internet?</summary><p data-en="Yes. Klaver Ven is 100% offline, with no ads, no accounts and no tracking.">Ja. Klaver Ven er 100 % offline – uden reklamer, brugerkonti og sporing.</p></details>
+        </div>
+        <p class="contact"><a class="btn primary" href="https://github.com/mainikris-coder/klaverven/issues" data-en="Contact support">Kontakt support</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p><a href="#funktioner" data-en="Features">Funktioner</a><a href="privacy.html" data-en="Privacy policy">Privatlivspolitik</a><a href="#support">Support</a></p>
+      <p>© 2026 Klaver Ven</p>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Zoom"><img alt="" src=""></div>
+
+  <script>
+    (function () {
+      var $$ = function (s) { return Array.prototype.slice.call(document.querySelectorAll(s)); };
+      var attrs = [['data-en-alt', 'alt'], ['data-en-aria', 'aria-label']];
+
+      // Remember Danish originals so we can switch back and forth.
+      $$('[data-en]').forEach(function (el) { el.setAttribute('data-da', el.textContent); });
+      attrs.forEach(function (p) {
+        $$('[' + p[0] + ']').forEach(function (el) { el.setAttribute('data-da-' + p[1], el.getAttribute(p[1])); });
+      });
+
+      var titles = {
+        da: 'Klaver Ven – Lær at spille klaver med billeder og leg',
+        en: 'Klaver Ven – Learn Piano Through Pictures and Play'
+      };
+      var descs = {
+        da: document.querySelector('meta[name="description"]').content,
+        en: 'Klaver Ven is a 100% offline, child-friendly iPad app that teaches kids aged 4–10 to play piano with hand-drawn crayon icons — no sheet music needed.'
+      };
+
+      function setLang(lang) {
+        $$('[data-en]').forEach(function (el) {
+          el.textContent = lang === 'en' ? el.getAttribute('data-en') : el.getAttribute('data-da');
+        });
+        attrs.forEach(function (p) {
+          $$('[' + p[0] + ']').forEach(function (el) {
+            el.setAttribute(p[1], lang === 'en' ? el.getAttribute(p[0]) : el.getAttribute('data-da-' + p[1]));
+          });
+        });
+        document.documentElement.lang = lang;
+        document.title = titles[lang];
+        document.querySelector('meta[name="description"]').content = descs[lang];
+        $$('.lang button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.lang === lang)); });
+        try { localStorage.setItem('kv-lang', lang); } catch (e) {}
+      }
+
+      $$('.lang button').forEach(function (b) {
+        b.addEventListener('click', function () { setLang(b.dataset.lang); });
+      });
+      var saved = null;
+      try { saved = localStorage.getItem('kv-lang'); } catch (e) {}
+      if (saved === 'en') setLang('en');
+
+      // Gallery tabs
+      var tabs = $$('.tabs [role="tab"]');
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          tabs.forEach(function (t) {
+            var on = t === tab;
+            t.setAttribute('aria-selected', String(on));
+            document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+          });
+        });
+      });
+
+      // Lightbox
+      var lb = document.getElementById('lightbox');
+      var lbImg = lb.querySelector('img');
+      $$('.zoomable').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var img = btn.querySelector('img');
+          lbImg.src = img.currentSrc || img.src;
+          lbImg.alt = img.alt;
+          lb.classList.add('open');
+        });
+      });
+      lb.addEventListener('click', function () { lb.classList.remove('open'); });
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape') lb.classList.remove('open'); });
+    })();
+  </script>
+</body>
+</html>
